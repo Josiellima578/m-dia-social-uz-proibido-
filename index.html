@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uz Proibidos | Links Oficiais</title>
+    <!-- Importação do Font Awesome para os ícones oficiais das marcas -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        /* --- RESET E ESTILOS GERAIS --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0a0a0a 0%, #140202 100%);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        /* --- CONTAINER PRINCIPAL --- */
+        .container {
+            width: 100%;
+            max-width: 450px;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        /* --- PERFIL --- */
+        .profile {
+            margin-bottom: 30px;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid #ff0000;
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.6);
+            object-fit: cover;
+            margin-bottom: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.05);
+        }
+
+        .profile h1 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            margin-bottom: 5px;
+            color: #ffffff;
+            text-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+        }
+
+        .profile p {
+            font-size: 0.9rem;
+            color: #a0a0a0;
+        }
+
+        /* --- LINKS/BOTÕES --- */
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 40px;
+        }
+
+        .link-btn {
+            display: grid;
+            grid-template-columns: 40px 1fr 40px;
+            align-items: center;
+            padding: 16px;
+            text-decoration: none;
+            color: #fff;
+            background: rgba(20, 20, 20, 0.8);
+            border: 1px solid rgba(255, 0, 0, 0.3);
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            position: relative;
+        }
+
+        /* Alinhamento dos ícones dentro do botão */
+        .link-btn i {
+            font-size: 1.3rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Espaço fantasma na direita para manter o texto centralizado */
+        .link-btn::after {
+            content: "";
+            width: 40px;
+        }
+
+        /* Efeito de hover padrão para redes sociais (Brilho Vermelho) */
+        .link-btn:hover {
+            background: #ff0000;
+            color: #000000;
+            border-color: #ff0000;
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.6);
+            font-weight: 700;
+        }
+
+        /* Destaque especial para a Loja */
+        .link-btn.store {
+            background: #ff0000;
+            color: #000000;
+            border-color: transparent;
+            font-weight: 700;
+            animation: pulse 2s infinite;
+        }
+
+        .link-btn.store:hover {
+            background: #ffffff;
+            color: #000000;
+            box-shadow: 0 0 25px rgba(255, 255, 255, 0.6);
+            transform: scale(1.03);
+        }
+
+        /* --- RODAPÉ --- */
+        footer {
+            font-size: 0.8rem;
+            color: #444444;
+            margin-top: auto;
+        }
+
+        /* --- ANIMAÇÕES --- */
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 15px rgba(255, 0, 0, 0.4); }
+            50% { transform: scale(1.02); box-shadow: 0 0 25px rgba(255, 0, 0, 0.8); }
+            100% { transform: scale(1); box-shadow: 0 0 15px rgba(255, 0, 0, 0.4); }
+        }
+
+        /* Efeito de clique do JS */
+        .clicked {
+            transform: scale(0.95) !important;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Perfil -->
+        <header class="profile">
+            <!-- Insira o link da logo de vocês aqui -->
+            <img src="logo.png" alt="Uz Proibidos" class="profile-img">
+            <h1>UZ PROIBIDOS</h1>
+            <p>Conecte-se com a banca oficial</p>
+        </header>
+
+        <!-- Botões de Links com os Logotipos Oficiais -->
+        <main class="links-container">
+            
+            <!-- Link da Loja (Ícone de Sacola de Compras) -->
+            <a href="https://josiellima578.github.io/Uz-Proibido-SW/" target="_blank" class="link-btn store">
+                <i class="fa-solid fa-bag-shopping"></i> LOJA UZ PROIBIDO
+            </a>
+
+            <!-- Link Instagram (Logo Oficial) -->
+            <a href="https://www.instagram.com/uz_proibidosw" target="_blank" class="link-btn instagram">
+                <i class="fa-brands fa-instagram"></i> INSTAGRAM
+            </a>
+
+            <!-- Link TikTok (Logo Oficial) -->
+            <a href="https://www.tiktok.com/@uz.proibido.sw/" target="_blank" class="link-btn tiktok">
+                <i class="fa-brands fa-tiktok"></i> TIKTOK
+            </a>
+
+            <!-- Link YouTube (Logo Oficial) -->
+            <a href="https://youtube.com/@uzproibidosw?si=0Jrmfaw85AdruZ1B" target="_blank" class="link-btn youtube">
+                <i class="fa-brands fa-youtube"></i> YOUTUBE
+            </a>
+
+        </main>
+
+        <!-- Rodapé -->
+        <footer>
+            <p>© 2026 Uz Proibidos. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const links = document.querySelectorAll('.link-btn');
+
+            links.forEach(link => {
+                link.addEventListener('click', function() {
+                    this.classList.add('clicked');
+                    setTimeout(() => {
+                        this.classList.remove('clicked');
+                    }, 150);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
